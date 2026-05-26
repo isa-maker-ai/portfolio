@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Исхак Мыктаров — веб-разработчик из Манаса, Кыргызстан. Портфолио проектов.">
+  <meta name="theme-color" content="#0a0e17">
+  <title>Исхак Мыктаров — Веб-разработчик</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="header" id="header">
+    <a href="#hero" class="logo" aria-label="На главную">
+      <span class="logo-mark">IM</span>
+      <span class="logo-text">Исхак</span>
+    </a>
+
+    <div class="header-right">
+      <div class="lang" id="langSwitcher">
+        <button type="button" class="lang-btn" id="langBtn" aria-haspopup="listbox" aria-expanded="false">
+          <span id="langCurrent">RU</span>
+          <span class="lang-caret" aria-hidden="true">▾</span>
+        </button>
+        <ul class="lang-menu" id="langMenu" role="listbox" hidden>
+          <li role="option"><button type="button" data-lang="ru">RU · Русский</button></li>
+          <li role="option"><button type="button" data-lang="kg">KG · Кыргызча</button></li>
+          <li role="option"><button type="button" data-lang="en">EN · English</button></li>
+          <li role="option"><button type="button" data-lang="kz">KZ · Қазақша</button></li>
+        </ul>
+      </div>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Открыть меню" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <a href="#about" class="nav-link" data-i18n="nav.about">Обо мне</a>
+        <a href="#skills" class="nav-link" data-i18n="nav.skills">Навыки</a>
+        <a href="#projects" class="nav-link" data-i18n="nav.projects">Проекты</a>
+        <a href="#contact" class="nav-link nav-link--cta" data-i18n="nav.contact">Связаться</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-content reveal">
+        <p class="hero-badge">
+          <span class="hero-badge-dot"></span>
+          <span data-i18n="hero.badge">Веб-разработчик · Манас, КР</span>
+        </p>
+        <h1 class="hero-title">
+          <span data-i18n="hero.greeting">Привет, я</span>
+          <span class="gradient-text">Исхак Мыктаров</span>
+        </h1>
+        <p class="hero-subtitle" data-i18n="hero.subtitle">
+          Манасбекович. Делаю быстрые и аккуратные сайты на чистом HTML, CSS и JavaScript — без лишних фреймворков.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn--primary" data-i18n="hero.btnProjects">Смотреть проекты</a>
+          <a href="#about" class="btn btn--ghost" data-i18n="hero.btnAbout">Узнать больше</a>
+        </div>
+      </div>
+      <div class="hero-visual reveal reveal--delay" aria-hidden="true">
+        <div class="code-card">
+          <div class="code-card-header">
+            <span></span><span></span><span></span>
+            <span class="code-card-title">portfolio.html</span>
+          </div>
+          <pre class="code-card-body"><code>&lt;<span class="tok-tag">section</span> <span class="tok-attr">id</span>=<span class="tok-str">"hero"</span>&gt;
+  &lt;<span class="tok-tag">h1</span>&gt;Исхак Мыктаров&lt;/<span class="tok-tag">h1</span>&gt;
+  &lt;<span class="tok-tag">p</span>&gt;Web Developer&lt;/<span class="tok-tag">p</span>&gt;
+&lt;/<span class="tok-tag">section</span>&gt;</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-head reveal">
+        <span class="section-tag" data-i18n="about.tag">01 · Обо мне</span>
+        <h2 class="section-title" data-i18n="about.title">Кто я</h2>
+      </div>
+      <div class="about-grid">
+        <article class="about-card reveal">
+          <div class="about-icon" aria-hidden="true">📍</div>
+          <h3 data-i18n="about.c1title">Откуда я</h3>
+          <p data-i18n-html="about.c1text">Родился <strong>14 декабря 2011</strong> года в городе <strong>Манас</strong>, Кыргызстан. Живу здесь же и горжусь своим краем.</p>
+        </article>
+        <article class="about-card reveal reveal--delay">
+          <div class="about-icon" aria-hidden="true">💻</div>
+          <h3 data-i18n="about.c2title">Чем занимаюсь</h3>
+          <p data-i18n="about.c2text">Веб-разработчик: верстаю интерфейсы, пишу логику на JavaScript и собираю сайты, которые реально работают на телефоне и на десктопе.</p>
+        </article>
+        <article class="about-card reveal reveal--delay-2">
+          <div class="about-icon" aria-hidden="true">🎯</div>
+          <h3 data-i18n="about.c3title">Как работаю</h3>
+          <p data-i18n="about.c3text">Люблю чистый код, плавные анимации и понятную структуру. Каждый проект — как маленький продукт: от идеи до готовой ссылки.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section skills" id="skills">
+      <div class="section-head reveal">
+        <span class="section-tag" data-i18n="skills.tag">02 · Навыки</span>
+        <h2 class="section-title" data-i18n="skills.title">Мой стек</h2>
+      </div>
+      <ul class="skills-list reveal">
+        <li class="skill-chip">
+          <span class="skill-name">HTML5</span>
+          <span class="skill-bar"><span style="--w: 92%"></span></span>
+        </li>
+        <li class="skill-chip">
+          <span class="skill-name">CSS3</span>
+          <span class="skill-bar"><span style="--w: 88%"></span></span>
+        </li>
+        <li class="skill-chip">
+          <span class="skill-name">JavaScript</span>
+          <span class="skill-bar"><span style="--w: 80%"></span></span>
+        </li>
+        <li class="skill-chip">
+          <span class="skill-name" data-i18n="skills.s4">Адаптивная вёрстка</span>
+          <span class="skill-bar"><span style="--w: 85%"></span></span>
+        </li>
+        <li class="skill-chip">
+          <span class="skill-name" data-i18n="skills.s5">Семантика и доступность</span>
+          <span class="skill-bar"><span style="--w: 75%"></span></span>
+        </li>
+        <li class="skill-chip">
+          <span class="skill-name" data-i18n="skills.s6">Git и GitHub Pages</span>
+          <span class="skill-bar"><span style="--w: 70%"></span></span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="section-head reveal">
+        <span class="section-tag" data-i18n="projects.tag">03 · Проекты</span>
+        <h2 class="section-title" data-i18n="projects.title">Что уже сделал</h2>
+        <p class="section-desc" data-i18n="projects.desc">Пока один, но зато настоящий — для папиного бизнеса.</p>
+      </div>
+      <article class="project-card reveal">
+        <div class="project-preview">
+          <div class="project-browser">
+            <div class="project-browser-bar">
+              <span></span><span></span><span></span>
+              <span class="project-url">barsvent.kg</span>
+            </div>
+            <div class="project-screen">
+              <span class="project-screen-logo">BV</span>
+              <span class="project-screen-title">BarsVent</span>
+              <span class="project-screen-sub" data-i18n="projects.bvSub">VRF и вентиляция · КР</span>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <span class="project-tag" data-i18n="projects.bvTag">Коммерческий сайт</span>
+          <h3 class="project-title">BarsVent</h3>
+          <p class="project-text" data-i18n="projects.bvText">
+            Полноценный лендинг для компании папы: VRF-системы и производство воздуховодов в Кыргызстане.
+            Мультиязычность, блоки услуг, FAQ и призыв к заявке — всё на ванильном стеке.
+          </p>
+          <ul class="project-meta">
+            <li>HTML / CSS / JS</li>
+            <li data-i18n="projects.metaAdapt">Адаптив</li>
+            <li>GitHub Pages</li>
+          </ul>
+          <a href="https://isa-maker-ai.github.io/BarsVent/" class="btn btn--primary btn--block" target="_blank" rel="noopener noreferrer" data-i18n="projects.openSite">
+            Открыть сайт →
+          </a>
+        </div>
+      </article>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="contact-box reveal">
+        <span class="section-tag" data-i18n="contact.tag">04 · Контакт</span>
+        <h2 class="section-title" data-i18n="contact.title">Давай поработаем</h2>
+        <p class="contact-text" data-i18n="contact.text">
+          Нужен сайт, лендинг или доработка страницы? Пиши — обсудим задачу и сроки.
+        </p>
+        <div class="contact-links">
+          <a href="https://github.com/isa-maker-ai" class="contact-item" target="_blank" rel="noopener noreferrer">
+            <span class="contact-label">GitHub</span>
+            <span class="contact-value">@isa-maker-ai</span>
+          </a>
+          <a href="https://wa.me/996500446643" class="contact-item" id="contactWhatsApp" target="_blank" rel="noopener noreferrer">
+            <span class="contact-label">WhatsApp</span>
+            <span class="contact-value">+996 500 44 66 43</span>
+          </a>
+          <span class="contact-item">
+            <span class="contact-label" data-i18n="contact.location">Локация</span>
+            <span class="contact-value" data-i18n="contact.locationVal">Манас, Кыргызстан</span>
+          </span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year">2026</span> <span data-i18n="footer.text">Исхак Мыктаров Манасбекович · Сделано на ваниле</span></p>
+  </footer>
+
+  <a href="https://wa.me/996500446643" class="whatsapp-float" id="whatsappFloat" target="_blank" rel="noopener noreferrer" aria-label="Написать в WhatsApp">
+    <span class="whatsapp-float__ring" aria-hidden="true"></span>
+    <svg class="whatsapp-float__icon" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+      <path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <!-- Переводы в HTML — сайт виден даже без JS, GitHub Pages отдаёт контент сразу -->
+  <script type="application/json" id="i18n-data">
+  {
+    "ru": {
+      "meta.title": "Исхак Мыктаров — Веб-разработчик",
+      "meta.description": "Исхак Мыктаров — веб-разработчик из Манаса, Кыргызстан.",
+      "nav.homeLabel": "На главную",
+      "nav.toggle": "Открыть меню",
+      "nav.about": "Обо мне",
+      "nav.skills": "Навыки",
+      "nav.projects": "Проекты",
+      "nav.contact": "Связаться",
+      "hero.badge": "Веб-разработчик · Манас, КР",
+      "hero.greeting": "Привет, я",
+      "hero.subtitle": "Манасбекович. Делаю быстрые и аккуратные сайты на чистом HTML, CSS и JavaScript — без лишних фреймворков.",
+      "hero.btnProjects": "Смотреть проекты",
+      "hero.btnAbout": "Узнать больше",
+      "about.tag": "01 · Обо мне",
+      "about.title": "Кто я",
+      "about.c1title": "Откуда я",
+      "about.c1text": "Родился <strong>14 декабря 2011</strong> года в городе <strong>Манас</strong>, Кыргызстан. Живу здесь же и горжусь своим краем.",
+      "about.c2title": "Чем занимаюсь",
+      "about.c2text": "Веб-разработчик: верстаю интерфейсы, пишу логику на JavaScript и собираю сайты, которые реально работают на телефоне и на десктопе.",
+      "about.c3title": "Как работаю",
+      "about.c3text": "Люблю чистый код, плавные анимации и понятную структуру. Каждый проект — как маленький продукт: от идеи до готовой ссылки.",
+      "skills.tag": "02 · Навыки",
+      "skills.title": "Мой стек",
+      "skills.s4": "Адаптивная вёрстка",
+      "skills.s5": "Семантика и доступность",
+      "skills.s6": "Git и GitHub Pages",
+      "projects.tag": "03 · Проекты",
+      "projects.title": "Что уже сделал",
+      "projects.desc": "Пока один, но зато настоящий — для папиного бизнеса.",
+      "projects.bvSub": "VRF и вентиляция · КР",
+      "projects.bvTag": "Коммерческий сайт",
+      "projects.bvText": "Полноценный лендинг для компании папы: VRF-системы и производство воздуховодов в Кыргызстане. Мультиязычность, услуги, FAQ и заявка — на ванильном стеке.",
+      "projects.metaAdapt": "Адаптив",
+      "projects.openSite": "Открыть сайт →",
+      "contact.tag": "04 · Контакт",
+      "contact.title": "Давай поработаем",
+      "contact.text": "Нужен сайт, лендинг или доработка? Пиши — обсудим задачу и сроки.",
+      "contact.location": "Локация",
+      "contact.locationVal": "Манас, Кыргызстан",
+      "footer.text": "Исхак Мыктаров Манасбекович · Сделано на ваниле",
+      "whatsapp.aria": "Написать в WhatsApp",
+      "whatsapp.message": "Здравствуйте! Я с вашего портфолио. Хочу заказать сайт / обсудить проект. Можем поговорить?"
+    },
+    "en": {
+      "meta.title": "Iskhak Myktarov — Web Developer",
+      "meta.description": "Iskhak Myktarov — web developer from Manas, Kyrgyzstan.",
+      "nav.homeLabel": "Home",
+      "nav.toggle": "Open menu",
+      "nav.about": "About",
+      "nav.skills": "Skills",
+      "nav.projects": "Projects",
+      "nav.contact": "Contact",
+      "hero.badge": "Web developer · Manas, KG",
+      "hero.greeting": "Hi, I'm",
+      "hero.subtitle": "I build fast, clean websites with HTML, CSS, and JavaScript — no heavy frameworks.",
+      "hero.btnProjects": "View projects",
+      "hero.btnAbout": "Learn more",
+      "about.tag": "01 · About",
+      "about.title": "Who I am",
+      "about.c1title": "Where I'm from",
+      "about.c1text": "Born on <strong>December 14, 2011</strong> in <strong>Manas</strong>, Kyrgyzstan. I still live here and I'm proud of my hometown.",
+      "about.c2title": "What I do",
+      "about.c2text": "Web developer: interfaces, JavaScript logic, and sites that work great on phone and desktop.",
+      "about.c3title": "How I work",
+      "about.c3text": "Clean code, smooth animations, clear structure. Every project — from idea to live link.",
+      "skills.tag": "02 · Skills",
+      "skills.title": "My stack",
+      "skills.s4": "Responsive layout",
+      "skills.s5": "Semantics and accessibility",
+      "skills.s6": "Git and GitHub Pages",
+      "projects.tag": "03 · Projects",
+      "projects.title": "What I've built",
+      "projects.desc": "One real project so far — for my dad's business.",
+      "projects.bvSub": "VRF and ventilation · KG",
+      "projects.bvTag": "Commercial website",
+      "projects.bvText": "Full landing for my dad's company: VRF systems and ducts in Kyrgyzstan. Multilingual UI, services, FAQ — vanilla stack.",
+      "projects.metaAdapt": "Responsive",
+      "projects.openSite": "Open site →",
+      "contact.tag": "04 · Contact",
+      "contact.title": "Let's work together",
+      "contact.text": "Need a site or landing page? Message me — we'll discuss scope and timeline.",
+      "contact.location": "Location",
+      "contact.locationVal": "Manas, Kyrgyzstan",
+      "footer.text": "Iskhak Myktarov · Built on vanilla stack",
+      "whatsapp.aria": "Message on WhatsApp",
+      "whatsapp.message": "Hello! I came from your portfolio. I'd like to order a website / discuss a project. Can we talk?"
+    },
+    "kg": {
+      "meta.title": "Исхак Мыктаров — Веб-иштеп чыгуучу",
+      "meta.description": "Исхак Мыктаров — Манас шаарынан веб-иштеп чыгуучу.",
+      "nav.homeLabel": "Башкы бетке",
+      "nav.toggle": "Менюну ачуу",
+      "nav.about": "Мен жөнүндө",
+      "nav.skills": "Жөндөмдөр",
+      "nav.projects": "Долбоорлор",
+      "nav.contact": "Байланыш",
+      "hero.badge": "Веб-иштеп чыгуучу · Манас, КР",
+      "hero.greeting": "Салам, мен",
+      "hero.subtitle": "Таза HTML, CSS жана JavaScript менен ылдам сайттарды жасайм — фреймворксуз.",
+      "hero.btnProjects": "Долбоорлорду көрүү",
+      "hero.btnAbout": "Кененирээк",
+      "about.tag": "01 · Мен жөнүндө",
+      "about.title": "Киммин",
+      "about.c1title": "Кайданмын",
+      "about.c1text": "<strong>2011-жылдын 14-декабрында</strong> <strong>Манас</strong> шаарында туулганмын, Кыргызстан.",
+      "about.c2title": "Эмне кылам",
+      "about.c2text": "Веб-иштеп чыгуучу: интерфейстер, JavaScript, телефон жана компьютерде иштеп турган сайттар.",
+      "about.c3title": "Кантип иштейм",
+      "about.c3text": "Таза код, жумшак анимациялар, түшүнүктүү структура.",
+      "skills.tag": "02 · Жөндөмдөр",
+      "skills.title": "Менин стегим",
+      "skills.s4": "Адаптивдүү верстка",
+      "skills.s5": "Семантика жана жеткиликтүүлүк",
+      "skills.s6": "Git жана GitHub Pages",
+      "projects.tag": "03 · Долбоорлор",
+      "projects.title": "Эмне жасадым",
+      "projects.desc": "Азырынча бир долбоор — атамдын бизнеси үчүн.",
+      "projects.bvSub": "VRF жана вентиляция · КР",
+      "projects.bvTag": "Коммерциялык сайт",
+      "projects.bvText": "Атамдын компаниясы үчүн лендинг: VRF жана аба каналдары, КР. Көп тил, FAQ — ванил стек.",
+      "projects.metaAdapt": "Адаптив",
+      "projects.openSite": "Сайтты ачуу →",
+      "contact.tag": "04 · Байланыш",
+      "contact.title": "Бирге иштейли",
+      "contact.text": "Сайт керекпи? Жазыңыз — талкуулабыз.",
+      "contact.location": "Жайгашкан жери",
+      "contact.locationVal": "Манас, Кыргызстан",
+      "footer.text": "Исхак Мыктаров · Ванил стек",
+      "whatsapp.aria": "WhatsApp аркылуу жазуу",
+      "whatsapp.message": "Саламатсызбы! Портфолиоңуздан кирдим. Сайт жасоону каалайм. Сүйлөшөбүзбү?"
+    },
+    "kz": {
+      "meta.title": "Исхак Мыктаров — Веб-әзірлеуші",
+      "meta.description": "Исхак Мыктаров — Манас қаласынан веб-әзірлеуші.",
+      "nav.homeLabel": "Басты бетке",
+      "nav.toggle": "Мәзірді ашу",
+      "nav.about": "Мен туралы",
+      "nav.skills": "Дағдылар",
+      "nav.projects": "Жобалар",
+      "nav.contact": "Байланыс",
+      "hero.badge": "Веб-әзірлеуші · Манас, ҚР",
+      "hero.greeting": "Сәлем, мен",
+      "hero.subtitle": "HTML, CSS және JavaScript-пен жылдам сайттар — фреймворксыз.",
+      "hero.btnProjects": "Жобаларды көру",
+      "hero.btnAbout": "Толығырақ",
+      "about.tag": "01 · Мен туралы",
+      "about.title": "Кіммін",
+      "about.c1title": "Қайданмын",
+      "about.c1text": "<strong>2011 жылдың 14 желтоқсанында</strong> <strong>Манас</strong> қаласында туылғанмын, Қырғызстан.",
+      "about.c2title": "Не істеймін",
+      "about.c2text": "Веб-әзірлеуші: интерфейстер, JavaScript, телефон мен компьютерде жұмыс істейтін сайттар.",
+      "about.c3title": "Қалай жұмыс істеймін",
+      "about.c3text": "Таза код, анимациялар, түсінікті құрылым.",
+      "skills.tag": "02 · Дағдылар",
+      "skills.title": "Менің стегім",
+      "skills.s4": "Адаптивті верстка",
+      "skills.s5": "Семантика және қолжетімділік",
+      "skills.s6": "Git және GitHub Pages",
+      "projects.tag": "03 · Жобалар",
+      "projects.title": "Не жасадым",
+      "projects.desc": "Әзірше бір жоба — әкемнің бизнесі үшін.",
+      "projects.bvSub": "VRF және вентиляция · ҚР",
+      "projects.bvTag": "Коммерциялық сайт",
+      "projects.bvText": "Әкемнің компаниясына лендинг: VRF, ауа кәріздері, ҚР. Көптілді — ванил стек.",
+      "projects.metaAdapt": "Адаптив",
+      "projects.openSite": "Сайтты ашу →",
+      "contact.tag": "04 · Байланыс",
+      "contact.title": "Бірге жұмыс істейік",
+      "contact.text": "Сайт керек пе? Жазыңыз — талқылаймыз.",
+      "contact.location": "Орналасуы",
+      "contact.locationVal": "Манас, Қырғызстан",
+      "footer.text": "Исхак Мыктаров · Ванил стек",
+      "whatsapp.aria": "WhatsApp арқылы жазу",
+      "whatsapp.message": "Сәлеметсіз бе! Портфолиоңыздан келдім. Сайт тапсырғысы келеді. Сөйлесе аламыз ба?"
+    }
+  }
+  </script>
+
+  <script src="script.js"></script>
+</body>
+</html>
